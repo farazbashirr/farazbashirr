@@ -1,11 +1,11 @@
-# Hi 👋, I'm Muhammad Faraz Bashir
+<h1 align="center">Hi 👋, I'm Muhammad Faraz Bashir</h1>
 
-### AI Engineer | Agentic AI | Full Stack Developer
+<h3 align="center">AI Engineer | Agentic AI | Full Stack Developer</h3>
 
 <p align="center">
-  <a href="https://github.com/farazbashirr">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+<a href="https://faraz-bashir.vercel.app">
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
   <a href="https://www.linkedin.com/in/muhammad-faraz-bashir786">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
@@ -28,94 +28,21 @@
 - 🔍 Exploring **Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI orchestration**.
 - ⚙️ Experienced in backend development, API engineering, and integrating AI capabilities into practical applications.
 - 🚀 Building projects that combine AI, automation, and software engineering to solve real-world problems.
-- 📍 Rawalpindi, Pakistan | Open to AI Engineering opportunities.
+- 📍 Islamabad, Pakistan | Open to AI Engineering opportunities.
 
 ---
 
 ### 🧰 Technical Skills
 
-**AI Engineering & Agentic AI**
-
-<p>
-  <img src="https://img.shields.io/badge/AI_Agent_Development-2E9EF7?style=flat-square" />
-  <img src="https://img.shields.io/badge/Agentic_AI-2E9EF7?style=flat-square" />
-  <img src="https://img.shields.io/badge/LLM_Applications-2E9EF7?style=flat-square" />
-  <img src="https://img.shields.io/badge/RAG-2E9EF7?style=flat-square" />
-  <img src="https://img.shields.io/badge/Prompt_Engineering-2E9EF7?style=flat-square" />
-  <img src="https://img.shields.io/badge/AI_Workflow_Automation-2E9EF7?style=flat-square" />
-</p>
-
-**Languages & AI Frameworks**
-
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,cs" />
 </p>
-
-- Python
-- LangChain
-- LangGraph
-- FastAPI
-- LLM APIs
-- Embeddings & Vector Search
-
-**Backend & Software Engineering**
-
 <p align="left">
   <img src="https://skillicons.dev/icons?i=dotnet,postgres,mysql,sqlite" />
 </p>
-
-- ASP.NET Core MVC & Web API
-- RESTful API Development
-- Entity Framework Core
-- SQL Server
-- PostgreSQL
-- Clean Architecture
-
-**Tools & Technologies**
-
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,visualstudio,linux,html,css,js,react" />
 </p>
-
-- Git & GitHub
-- Docker
-- ChromaDB
-- SQLite
-- React & TypeScript
-
----
-
-### 🚀 Featured Projects
-
-**1. DocuMind AI — RAG-Based Knowledge Assistant**
-
-A document intelligence application that processes uploaded PDFs, retrieves relevant information through vector search, and generates context-aware answers.
-
-- PDF processing and document chunking
-- Embeddings and semantic retrieval
-- Context-aware question answering
-- Source-based responses
-
-**Tech Stack:** Python · FastAPI · LangChain · RAG · ChromaDB · React
-
-🔗 [GitHub Repository](https://github.com/farazbashirr/DocuMind-AI) · [Live Demo](https://documind-frontend-production-0.up.railway.app/documents)
-
-**2. Global Superstore Sales Analytics**
-
-A data analytics project uncovering sales trends, customer insights, and regional business performance through data exploration and feature engineering.
-
-**Tech Stack:** Python · Pandas · NumPy · Data Analytics · Machine Learning
-
-🔗 [GitHub Repository](https://github.com/farazbashirr/global-superstore-sales-analytics)
-
-**3. StockPilot — Inventory, POS & Billing System**
-
-A comprehensive inventory, POS, and billing management system designed to streamline business operations through structured backend architecture.
-
-**Tech Stack:** C# · .NET · ASP.NET Core · Entity Framework Core · SQL Server
-
-🔗 [GitHub Repository](https://github.com/farazbashirr/StockPilot)
-
 ---
 
 ### 📊 GitHub Stats
